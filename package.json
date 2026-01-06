@@ -1,15 +1,16 @@
 {
   "name": "rednote-remix",
-  "displayName": "Rednote remix",
+  "displayName": "RedNote Remix",
   "version": "0.0.1",
-  "description": "A basic Plasmo extension.",
-  "author": "Plasmo Corp. <foss@plasmo.com>",
+  "description": "帮助创作者在浏览小红书网页版时，一键提取爆款笔记的写作结构和风格，生成高质量种草文案",
+  "author": "RedNote Remix Team",
   "scripts": {
     "dev": "plasmo dev",
     "build": "plasmo build",
     "package": "plasmo package"
   },
   "dependencies": {
+    "lucide-react": "^0.562.0",
     "plasmo": "0.90.5",
     "react": "18.2.0",
     "react-dom": "18.2.0"
@@ -20,12 +21,22 @@
     "@types/node": "20.11.5",
     "@types/react": "18.2.48",
     "@types/react-dom": "18.2.18",
+    "autoprefixer": "^10.4.23",
+    "fast-check": "^4.5.3",
+    "postcss": "^8.5.6",
     "prettier": "3.2.4",
+    "tailwindcss": "^3.4.19",
     "typescript": "5.3.3"
   },
   "manifest": {
     "host_permissions": [
-      "https://*/*"
+      "https://www.xiaohongshu.com/*",
+      "https://api.openai.com/*",
+      "https://api.deepseek.com/*",
+      "https://ark.cn-beijing.volces.com/*"
+    ],
+    "permissions": [
+      "storage"
     ]
   }
 }
